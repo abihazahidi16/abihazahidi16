@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Abiha Zahidi 👋
 
-<!--
-**abihazahidi16/abihazahidi16** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 AI student, 3rd semester, FUUAST, Pakistan
+🌱 Learning Python, machine learning, and building real projects
+📍 Based in Federal Urdu University of Arts, Science & Technology, Pakistan
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+
+- **Languages:** Python, C++
+- **AI / Data:** Machine Learning (learning)
+- **Other:** Data Structures, Databases, Streamlit, Git & GitHub
+
+---
+
+## 🚀 Projects
+
+- **Pakistan House Price Prediction**: a machine learning project that predicts house prices
+- **Clinic / Doctor Appointment System**: built together with benish12345
+- More projects coming soon!
+
+---
+
+## 🎯 Currently
+
+- Practicing Python OOP and data structures
+- Exploring which AI area I like most (ML, NLP, computer vision)
+- Building projects and sharing them here
+
+---
+
+## 📫 Connect with me
+
+ [Email] abeersultan120@gmail.com
